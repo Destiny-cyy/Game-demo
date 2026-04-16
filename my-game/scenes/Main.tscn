@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://dq8r4mf6k9s02"]
+
+[ext_resource type="PackedScene" path="res://scenes/Map.tscn" id="1_map"]
+[ext_resource type="PackedScene" path="res://scenes/Player.tscn" id="2_player"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="3_gm"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("3_gm")
+
+[node name="Map" parent="." instance=ExtResource("1_map")]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
